@@ -50,6 +50,7 @@ const semana06 = {
       block: "UNIDAD 1 · SEMANA 06",
       title: "No empieces diseñando. Empieza decidiendo.",
       subtitle: "Una buena idea necesita una dirección creativa.",
+      image: "/images/contenido/Sem6/01_Empieza_decidiendo.png",
       body: "Una campaña necesita una idea que conecte todas sus piezas. Hoy transformaremos la información de nuestra marca en una dirección creativa clara.",
     },
     {
@@ -57,6 +58,7 @@ const semana06 = {
       kind: "questions",
       block: "ACTIVACIÓN · 15 MIN",
       title: "Tres publicaciones. ¿Una misma campaña?",
+      image: "/images/contenido/Sem6/02_Tres_publicaciones_una_campana.png",
       body: "Imagina una marca de café que publica una fotografía con descuento, un tutorial de preparación y una historia sobre el origen del café.",
       questions: [
         "¿Qué relación existe entre estas tres publicaciones?",
@@ -70,6 +72,7 @@ const semana06 = {
       block: "FUNDAMENTOS · BRIEF",
       title: "¿Qué es un brief creativo?",
       accent: "LA CREATIVIDAD NECESITA DIRECCIÓN",
+      image: "/images/contenido/Sem6/03_Que_es_un_brief_creativo.png",
       body: "Es un documento que reúne la información necesaria para orientar una propuesta de comunicación. Define marca, audiencia, problema, objetivo, mensaje, entregables y restricciones.",
       question: "¿Qué puede suceder cuando diseñamos sin conocer el objetivo?",
     },
@@ -77,6 +80,7 @@ const semana06 = {
       id: 4,
       kind: "table",
       block: "FUNDAMENTOS · ESTRUCTURA",
+      image: "/images/contenido/Sem6/04_Elementos_de_un_brief_profesional.png",
       title: "Los elementos de un brief profesional.",
       columns: ["Elemento", "Pregunta que responde"],
       rows: [
@@ -95,6 +99,7 @@ const semana06 = {
       kind: "statement",
       block: "FUNDAMENTOS · CONCEPTO CREATIVO",
       title: "Una campaña necesita una idea central.",
+      image: "/images/contenido/Sem6/05_Una_campana_necesita_una_idea_central.png",
       accent: "CADA TAZA TIENE UNA HISTORIA",
       body: "El concepto creativo conecta los mensajes y formatos de una campaña. Café Raíz podría utilizar una misma idea en fotografías, historias de origen, videos de preparación y publicaciones educativas.",
       question: "¿Cómo mantenemos una idea coherente en formatos diferentes?",
@@ -103,6 +108,7 @@ const semana06 = {
       id: 6,
       kind: "table",
       block: "FUNDAMENTOS · IDEACIÓN",
+      image: "/images/contenido/Sem6/06_La_primera_idea_no_siempre_es_la_mejor.png",
       title: "La primera idea no siempre es la mejor.",
       columns: ["Enfoque", "Camino creativo"],
       rows: [
@@ -118,6 +124,7 @@ const semana06 = {
       block: "FUNDAMENTOS · INTELIGENCIA ARTIFICIAL",
       title: "La IA propone. El equipo decide.",
       accent: "NO CONFUNDAS UNA PROPUESTA CON UN HECHO",
+      image: "/images/contenido/Sem6/07_La_IA_propone_el_equipo_decide.png",
       body: "La inteligencia artificial puede ayudar a explorar enfoques, comparar alternativas y mejorar mensajes. Sin embargo, puede generar ideas genéricas, inventar información o proponer mensajes incompatibles con la marca.",
       question: "¿Qué partes de una propuesta de IA deberíamos verificar?",
     },
@@ -125,6 +132,7 @@ const semana06 = {
       id: 8,
       kind: "questions",
       block: "FUNDAMENTOS · PROMPTING",
+      image: "/images/contenido/Sem6/08_Un_buen_prompt_necesita_contexto.png",
       title: "Un buen prompt necesita contexto.",
       questions: [
         "¿Qué rol desempeñará la IA?",
@@ -141,6 +149,7 @@ const semana06 = {
       kind: "table",
       block: "FUNDAMENTOS · EVALUACIÓN",
       title: "No todas las ideas merecen producirse.",
+      image: "/images/contenido/Sem6/09_Evalua_antes_de_producir.png",
       columns: ["Criterio", "Qué analizamos"],
       rows: [
         ["Relevancia", "¿Conecta con el consumidor?"],
@@ -154,6 +163,7 @@ const semana06 = {
       kind: "table",
       block: "DEMOSTRACIÓN · CAFÉ RAÍZ",
       title: "Construyamos un brief en vivo.",
+      image: "/images/contenido/Sem6/10_Construyamos_un_brief_en_vivo.png",
       columns: ["Elemento", "Café Raíz"],
       rows: [
         ["Marca", "Café Raíz"],
@@ -170,6 +180,7 @@ const semana06 = {
       kind: "statement",
       block: "DEMOSTRACIÓN · PROMPT",
       title: "Construyamos un prompt profesional.",
+      image: "/images/contenido/Sem6/11_Construyamos_un_prompt_profesional.png",
       accent: "CONTEXTO + OBJETIVO + RESTRICCIONES",
       body: "Actúa como estratega creativo de Café Raíz. Nuestro público desea preparar café artesanal en casa. Propón tres conceptos de campaña: emocional, educativo y experiencial. Incluye nombre, idea central, mensaje, publicación y justificación. Evita promesas no verificadas y presupuestos elevados.",
       question: "¿Qué mejorarías en las propuestas obtenidas?",
@@ -178,6 +189,7 @@ const semana06 = {
       id: 12,
       kind: "table",
       block: "DEMOSTRACIÓN · DIRECCIÓN CREATIVA",
+      image: "/images/contenido/Sem6/12_De_tres_ideas_a_una_campana.png",
       title: "De tres ideas a una campaña.",
       columns: ["Enfoque", "Concepto"],
       rows: [
@@ -198,6 +210,7 @@ const semana06 = {
       id: 14,
       kind: "present",
       block: "PRESENTACIÓN · 15 MIN",
+        image: "/images/contenido/Sem6/14_Defiende_tu_idea_creativa.png",
       title: "Defiende tu idea creativa.",
       body: "Cada equipo explica su brief, presenta tres alternativas, justifica la seleccionada y muestra su prototipo.",
       quote: "¿Qué aportó la IA y qué decidió realmente el equipo?",
@@ -206,6 +219,7 @@ const semana06 = {
       id: 15,
       kind: "questions",
       block: "REFLEXIÓN · 5 MIN",
+        image: "/images/contenido/Sem6/15_Que_aprendimos_hoy.png",
       title: "¿Qué aprendimos hoy?",
       questions: [
         "¿Por qué necesitamos un brief antes de producir?",
@@ -218,6 +232,7 @@ const semana06 = {
       id: 16,
       kind: "homework",
       block: "TRABAJO AUTÓNOMO",
+        image: "/images/contenido/Sem6/16_Una_idea_tres_piezas_conectadas.png",
       title: "Una idea de campaña. Tres piezas conectadas.",
       body: "Mejora el brief y desarrolla una publicación estática, una historia y un carrusel de tres láminas, todos conectados por el mismo concepto.",
       note: "Entrega en Moodle el PDF con las piezas, copies, CTA y justificaciones, además de una presentación de cinco diapositivas.",
