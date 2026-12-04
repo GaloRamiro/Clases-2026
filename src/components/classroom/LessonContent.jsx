@@ -29,6 +29,7 @@ import CrmWorkshop from "./CrmWorkshop";
 import CrmWeek02Workshop from "./CrmWeek02Workshop";
 import CrmWeek03Workshop from "./CrmWeek03Workshop";
 import CrmWeek04Workshop from "./CrmWeek04Workshop";
+import CrmWeek05Workshop from "./CrmWeek05Workshop";
 import ContentWeek02Workshop from "./ContentWeek02Workshop";
 import ContentWeek03Workshop from "./ContentWeek03Workshop";
 import ContentWeek04Workshop from "./ContentWeek04Workshop";
@@ -638,6 +639,17 @@ function SlideBody({ slide, lesson, studentName }) {
       return (
         <CrmWeek04Workshop
           kind={slide.kind}
+          lessonId={lesson.id}
+          studentName={studentName}
+        />
+      );
+    case "crm05-message-correction":
+    case "crm05-template-builder":
+    case "crm05-bitrix-lab":
+      return (
+        <CrmWeek05Workshop
+          kind={slide.kind}
+          slide={slide}
           lessonId={lesson.id}
           studentName={studentName}
         />

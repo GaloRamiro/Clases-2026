@@ -43,6 +43,7 @@ import crmSemana01 from "./crm/semana01";
 import crmSemana02 from "./crm/semana02";
 import crmSemana03 from "./crm/semana03";
 import crmSemana04 from "./crm/semana04";
+import crmSemana05 from "./crm/semana05";
 
 const lessons = {
   contenido: {
@@ -92,6 +93,7 @@ const lessons = {
     2: crmSemana02,
     3: crmSemana03,
     4: crmSemana04,
+    5: crmSemana05,
   },
 };
 

@@ -1,0 +1,651 @@
+/* ==========================================
+   AULA DIGITAL
+   CRM - SEMANA 05
+   COMUNICACIÓN EFECTIVA Y AUTOMATIZADA
+========================================== */
+
+.crm05-workshop {
+  --crm05-primary: #172236;
+  --crm05-accent: #21788b;
+  --crm05-text: #344b65;
+  --crm05-muted: #64748b;
+  --crm05-border: #dbe3ed;
+  --crm05-background: #f5f7fa;
+  --crm05-white: #ffffff;
+
+  width: 100%;
+  color: var(--crm05-primary);
+  font-family: inherit;
+  line-height: 1.6;
+}
+
+.crm05-workshop,
+.crm05-workshop * {
+  box-sizing: border-box;
+}
+
+.crm05-workshop h2,
+.crm05-workshop h3,
+.crm05-workshop p {
+  margin-top: 0;
+}
+
+.crm05-workshop p {
+  color: var(--crm05-text);
+}
+
+.crm05-workshop h3 {
+  font-size: 21px;
+  font-weight: 750;
+  line-height: 1.35;
+  margin-bottom: 12px;
+}
+
+/* ==========================================
+   CABECERA
+========================================== */
+
+.crm05-header {
+  padding: 30px;
+  border-radius: 16px;
+  background: var(--crm05-primary);
+  color: var(--crm05-white);
+  margin-bottom: 24px;
+}
+
+.crm05-eyebrow {
+  display: block;
+  color: #8bd2df;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.crm05-header h2 {
+  font-size: clamp(24px, 3vw, 36px);
+  line-height: 1.2;
+  margin-bottom: 14px;
+  color: #ffffff;
+}
+
+.crm05-header p {
+  max-width: 850px;
+  color: #d6e0ed;
+  margin-bottom: 20px;
+}
+
+.crm05-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.crm05-tags span {
+  display: inline-flex;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.07);
+  color: #ffffff;
+  font-size: 12px;
+}
+
+/* ==========================================
+   TARJETAS
+========================================== */
+
+.crm05-card {
+  background: var(--crm05-white);
+  border: 1px solid var(--crm05-border);
+  border-radius: 14px;
+  padding: 25px;
+  margin-bottom: 20px;
+  min-width: 0;
+}
+
+.crm05-card-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.crm05-card-heading h3 {
+  margin-bottom: 6px;
+}
+
+.crm05-card-heading p {
+  margin-bottom: 0;
+}
+
+.crm05-number {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eaf2f5;
+  color: var(--crm05-accent);
+  border-radius: 10px;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.crm05-two-columns {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+/* ==========================================
+   INSTRUCCIONES
+========================================== */
+
+.crm05-instructions {
+  background: #eef3f8;
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 4px solid var(--crm05-accent);
+  margin-bottom: 24px;
+}
+
+.crm05-instructions ol {
+  padding-left: 20px;
+  margin: 10px 0 0;
+}
+
+.crm05-instructions li {
+  color: var(--crm05-text);
+  margin-bottom: 5px;
+}
+
+.crm05-info {
+  padding: 16px 18px;
+  background: #eef4f8;
+  border-left: 4px solid var(--crm05-accent);
+  border-radius: 6px;
+  color: var(--crm05-text);
+  font-size: 14px;
+  margin: 16px 0;
+}
+
+/* ==========================================
+   FORMULARIOS
+========================================== */
+
+.crm05-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.crm05-field > span {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--crm05-primary);
+}
+
+.crm05-field input:not([type="checkbox"]),
+.crm05-field textarea,
+.crm05-field select {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: 13px 15px;
+  border: 1px solid var(--crm05-border);
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--crm05-primary);
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.6;
+  outline: none;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.crm05-field textarea {
+  resize: vertical;
+  min-height: 95px;
+}
+
+.crm05-field input:focus,
+.crm05-field textarea:focus,
+.crm05-field select:focus {
+  border-color: var(--crm05-accent);
+  box-shadow: 0 0 0 3px rgba(33, 120, 139, 0.1);
+}
+
+.crm05-field input::placeholder,
+.crm05-field textarea::placeholder {
+  color: #94a3b8;
+}
+
+.crm05-checkbox-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.crm05-check-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  background: #f8fafc;
+  border: 1px solid var(--crm05-border);
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.crm05-workshop input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  accent-color: var(--crm05-accent);
+  flex-shrink: 0;
+}
+
+/* ==========================================
+   PROGRESO
+========================================== */
+
+.crm05-progress {
+  margin-top: 24px;
+}
+
+.crm05-progress-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.crm05-progress-header span {
+  color: var(--crm05-muted);
+}
+
+.crm05-progress-header strong {
+  color: var(--crm05-accent);
+}
+
+.crm05-progress-track {
+  width: 100%;
+  height: 9px;
+  background: #e2e8f0;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.crm05-progress-fill {
+  height: 100%;
+  background: var(--crm05-accent);
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+/* ==========================================
+   MENSAJES INCORRECTOS
+========================================== */
+
+.crm05-incorrect {
+  padding: 20px;
+  background: #fff5f5;
+  border: 1px solid #f2d1d1;
+  border-left: 4px solid #c24141;
+  border-radius: 8px;
+  margin-bottom: 22px;
+}
+
+.crm05-incorrect > span {
+  color: #a32e2e;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.crm05-incorrect p {
+  margin: 8px 0 0;
+  color: #733737;
+  font-size: 16px;
+}
+
+/* ==========================================
+   CAMPOS DINÁMICOS
+========================================== */
+
+.crm05-token-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.crm05-token {
+  padding: 8px 12px;
+  background: #eaf3f6;
+  color: var(--crm05-accent);
+  border: 1px solid #c6dfe5;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.crm05-token:hover {
+  background: #d8eaf0;
+}
+
+/* ==========================================
+   VISTA PREVIA DE CORREO
+========================================== */
+
+.crm05-email {
+  border: 1px solid var(--crm05-border);
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  background: #ffffff;
+}
+
+.crm05-email-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 20px;
+  background: #f4f7fa;
+  border-bottom: 1px solid var(--crm05-border);
+}
+
+.crm05-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: var(--crm05-accent);
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.crm05-email-header strong,
+.crm05-email-header small {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.crm05-email-header small {
+  color: var(--crm05-muted);
+}
+
+.crm05-email-subject {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 20px;
+  border-bottom: 1px solid var(--crm05-border);
+}
+
+.crm05-email-subject span {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  color: var(--crm05-muted);
+}
+
+.crm05-email-subject strong {
+  overflow-wrap: anywhere;
+}
+
+.crm05-email-body {
+  padding: 24px;
+  min-height: 230px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: var(--crm05-text);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   BOTONES
+========================================== */
+
+.crm05-button {
+  display: block;
+  width: 100%;
+  padding: 13px 18px;
+  border: none;
+  border-radius: 8px;
+  background: var(--crm05-primary);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 22px;
+  transition: background 0.2s ease;
+}
+
+.crm05-button:hover {
+  background: var(--crm05-accent);
+}
+
+.crm05-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.crm05-copy-notice {
+  font-size: 13px;
+  color: var(--crm05-accent);
+}
+
+/* ==========================================
+   VALIDACIONES
+========================================== */
+
+.crm05-validation-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e8edf3;
+  font-size: 14px;
+}
+
+.crm05-valid {
+  color: #16803d;
+}
+
+.crm05-pending {
+  color: #a16207;
+}
+
+/* ==========================================
+   LABORATORIO BITRIX24
+========================================== */
+
+.crm05-resource {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px;
+  background: #f4f7fa;
+  border: 1px solid var(--crm05-border);
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.crm05-resource p {
+  margin: 4px 0 0;
+  font-size: 14px;
+}
+
+.crm05-resource a {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 18px;
+  background: var(--crm05-primary);
+  color: #ffffff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.crm05-resource a:hover {
+  background: var(--crm05-accent);
+}
+
+.crm05-step-time {
+  display: block;
+  color: var(--crm05-accent);
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.crm05-expected {
+  padding: 15px 18px;
+  border-radius: 8px;
+  background: #f1f5f9;
+  margin: 18px 0;
+}
+
+.crm05-expected strong {
+  font-size: 13px;
+}
+
+.crm05-expected p {
+  font-size: 14px;
+  margin: 5px 0 0;
+}
+
+.crm05-completed {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px;
+  background: #edf5f7;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ==========================================
+   GUARDADO Y DESCARGA
+========================================== */
+
+.crm05-save-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--crm05-muted);
+  margin: 20px 0;
+}
+
+.crm05-status-dot {
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+  background: #22a35a;
+  border-radius: 50%;
+}
+
+.crm05-status-error {
+  background: #c24141;
+}
+
+.crm05-delivery {
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid var(--crm05-border);
+  background: #f3f6fa;
+}
+
+.crm05-warning {
+  padding: 15px 18px;
+  border-radius: 8px;
+  border: 1px solid #ead7a7;
+  background: #fffbeb;
+  color: #854d0e;
+  font-size: 14px;
+}
+
+.crm05-warning p {
+  margin-bottom: 0;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 900px) {
+  .crm05-two-columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .crm05-header {
+    padding: 22px;
+  }
+
+  .crm05-card {
+    padding: 18px;
+  }
+
+  .crm05-card h3 {
+    font-size: 18px;
+  }
+
+  .crm05-checkbox-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .crm05-resource {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .crm05-resource a {
+    width: 100%;
+  }
+
+  .crm05-progress-header {
+    flex-wrap: wrap;
+  }
+
+  .crm05-delivery {
+    padding: 18px;
+  }
+
+  .crm05-email-body {
+    padding: 18px;
+  }
+
+  .crm05-number {
+    width: 36px;
+    height: 36px;
+    font-size: 14px;
+  }
+}
